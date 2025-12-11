@@ -1,18 +1,8 @@
-# 🧪 Redox-Detecting Deep Learning
+# 🧪 Open-EChemNet: Deep Learning-based Autonomous Electrochemistry Analysis
 
-<p align="center">
-  <strong>Deep Learning for Electrochemical Mechanism Discernment</strong>
-</p>
+[Website](https://uncsciml.github.io/Open-EChemNet/) | [CV Detection](https://pubs.acs.org/doi/10.1021/acselectrochem.4c00014) | [CV Analysis](https://pubs.acs.org/doi/10.1021/acsmeasuresciau.2c00045) | [EIS Analysis](https://pubs.acs.org/doi/10.1021/acs.jpcc.4c06206) | [Automation](https://www.nature.com/articles/s41467-024-47210-x)
 
-<p align="center">
-  <a href="#-overview">Overview</a> •
-  <a href="#-papers">Papers</a> •
-  <a href="#-installation">Installation</a> •
-  <a href="#-usage">Usage</a> •
-  <a href="#-repository-structure">Repository Structure</a> •
-  <a href="#-citation">Citation</a> •
-  <a href="#-license">License</a>
-</p>
+**Team Member**: [Weitong Zhang (UNC)](https://zeroweight.github.io), [Quanquan Gu （UCLA）](https://web.cs.ucla.edu/~qgu/), [Chong Liu (UCLA)](https://cliulab.com) 
 
 ---
 
@@ -35,26 +25,39 @@ This repository contains the implementation of deep learning models for electroc
 
 This repository implements methods from three peer-reviewed publications:
 
-### 1. Redox-Detecting Deep Learning (2024)
+### 1. Redox-Detecting Deep Learning
 **Hoar, Benjamin B., et al.** "Redox-Detecting Deep Learning for Mechanism Discernment in Cyclic Voltammograms of Multiple Redox Events." *ACS Electrochemistry* 1.1 (2024): 52-62.
 
 - Focus: Multi-redox event detection and mechanism classification
 - Method: Faster R-CNN with 1D ResNet backbone
 - Key contribution: Simultaneous detection and classification of multiple redox events
 
-### 2. Electrochemical Mechanistic Analysis (2022)
+![](figs/Figure_CV.jpg)
+
+### 2. Electrochemical Mechanistic Analysis
 **Hoar, Benjamin B., et al.** "Electrochemical mechanistic analysis from cyclic voltammograms based on deep learning." *ACS Measurement Science Au* 2.6 (2022): 595-604.
 
 - Focus: Single mechanism classification from cyclic voltammograms
 - Method: Deep learning-based automated mechanism identification
 - Key contribution: End-to-end learning for mechanism discernment
 
-### 3. EIS Data Preprocessing (2025)
+### 3. EIS Data Preprocessing and Analysis
 **Sun, Jingwen, et al.** "Inquiry into the Appropriate Data Preprocessing of Electrochemical Impedance Spectroscopy for Machine Learning." *The Journal of Physical Chemistry C* 129.2 (2025): 1044-1051.
 
 - Focus: Optimal preprocessing strategies for EIS data
 - Method: Systematic investigation of preprocessing techniques
 - Key contribution: Guidelines for effective EIS data preparation for ML models
+
+![](figs/Figure_EIS.jpg)
+
+### 4. Autonomous closed-loop mechanistic investigation 
+**Sheng, Hongyuan, et al.** "Autonomous closed-loop mechanistic investigation of molecular electrochemistry via automation." *Nature communications* 15.1 (2024): 2781.
+
+- Focus: Autonomous closed-loop mechanistic investigation
+- Method: Bayesian Optimization using CV data and neural network prediction
+- Key contribution: autonomous platform leveraging ML models in electrochemistry reserach
+
+![](figs/Figure_Automation.jpg)
 
 ---
 
@@ -153,6 +156,15 @@ redox-detecting/
 ```
 
 ---
+## ✈️ Ongoing Support
+
+We are activately updating Open-EChemNet to support the community research. Belows are the most recent todos.
+
+- [ ] Cleanup the GPU-support code for ECM -> EIS simulation
+- [ ] Merge the EIS data representation with CV
+- [ ] Cleanup the 
+
+---
 
 ## 📄 Citation
 
@@ -191,27 +203,30 @@ If you use this code in your research, please cite the relevant papers:
   year={2025},
   publisher={ACS Publications}
 }
+
+@article{sheng2024autonomous,
+  title={Autonomous closed-loop mechanistic investigation of molecular electrochemistry via automation},
+  author={Sheng, Hongyuan and Sun, Jingwen and Rodr{\'\i}guez, Oliver and Hoar, Benjamin B and Zhang, Weitong and Xiang, Danlei and Tang, Tianhua and Hazra, Avijit and Min, Daniel S and Doyle, Abigail G and others},
+  journal={Nature communications},
+  volume={15},
+  number={1},
+  pages={2781},
+  year={2024},
+  publisher={Nature Publishing Group UK London}
+}
 ```
 
 ---
 
 ## 📧 Contact
 
-For questions, issues, or collaborations, please open an issue on GitHub or contact the maintainers.
+For questions, issues, or collaborations, please open an issue on GitHub or contact [Weitong Zhang](https://zeroweight.github.io)
 
 ---
 
-## 📜 License
+## 📧 Acknowledgement
 
-This project is licensed under the **Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International License** (CC BY-NC-ND 4.0).
-
-See [LICENSE](LICENSE) for full details.
-
----
-
-## 🙏 Acknowledgments
-
-This work was supported by the UNC School of Science and Mathematics. We thank all contributors and collaborators who made this research possible.
+This project is supported by NSF-CHE-2140762; NSF-CHE-2247426
 
 ---
 

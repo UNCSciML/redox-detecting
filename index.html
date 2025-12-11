@@ -12,7 +12,7 @@
   <meta name="keywords" content="electrochemistry, deep learning, cyclic voltammetry, machine learning, redox detection, EIS">
   <meta name="viewport" content="width=device-width, initial-scale=1">
 
-  <title>Redox-Detecting Deep Learning</title>
+  <title>🧪 Open-EChemNet</title>
   
   <style>
     * {
@@ -259,26 +259,30 @@
 <body>
   <header>
     <div class="container">
-      <h1>🧪 Redox-Detecting Deep Learning</h1>
-      <p class="subtitle">Deep Learning for Electrochemical Mechanism Discernment</p>
-      <p class="authors">Benjamin B. Hoar, Jingwen Sun, and collaborators</p>
-      <p class="affiliation">University of North Carolina School of Science and Mathematics</p>
+      <h1>🧪 Open-EchemNet</h1>
+      <p class="subtitle">Deep Learning-based Autonomous Electrochemistry Analysis
+      </p>
+      <p class="authors">Weitong Zhang, Quanquan Gu, and Chong Liu</p>
+      <p class="affiliation">University of California, Los Angeles | University of North Carolina at Chapel Hill</p>
       
       <div class="buttons">
-        <a href="https://github.com/UNCSciML/redox-detecting" class="button" target="_blank">
+        <a href="https://github.com/UNCSciML/Open-EChemNet" class="button" target="_blank">
           <svg viewBox="0 0 16 16" fill="currentColor">
             <path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/>
           </svg>
           Code
         </a>
-        <a href="https://pubs.acs.org/doi/10.1021/acselectrochem.3c00056" class="button" target="_blank">
-          📄 Paper (2024)
+        <a href="https://pubs.acs.org/doi/10.1021/acselectrochem.4c00014" class="button" target="_blank">
+          📄 CV Detection
         </a>
-        <a href="https://pubs.acs.org/doi/10.1021/acsmeasuresciau.2c00050" class="button" target="_blank">
-          📄 Paper (2022)
+        <a href="https://pubs.acs.org/doi/10.1021/acsmeasuresciau.2c00045" class="button" target="_blank">
+          📄 CV Analysis
         </a>
-        <a href="https://pubs.acs.org/doi/10.1021/acs.jpcc.4c07215" class="button" target="_blank">
-          📄 Paper (2025)
+        <a href="https://pubs.acs.org/doi/10.1021/acs.jpcc.4c06206" class="button" target="_blank">
+          📄 EIS Analysis
+        </a>
+        <a href="https://www.nature.com/articles/s41467-024-47210-x" class="button" target="_blank">
+          📄 Electrochemical Automation
         </a>
       </div>
     </div>
@@ -289,7 +293,7 @@
       <h2>Overview</h2>
       <p>
         This project presents a comprehensive suite of deep learning methods for electrochemical data analysis. 
-        Our work spans three major contributions to the field, addressing critical challenges in cyclic voltammetry 
+        Our work spans four major contributions to the field, addressing critical challenges in cyclic voltammetry, electrochemical impedance spectroscopy, and electrochemical automation.
         and electrochemical impedance spectroscopy analysis through advanced machine learning techniques.
       </p>
       <p>
@@ -333,11 +337,10 @@
           ACS Electrochemistry, Volume 1, Issue 1, Pages 52-62 (2024)
         </div>
         <div class="paper-abstract">
-          <strong>Abstract:</strong> This work presents a novel deep learning approach for detecting and classifying 
-          multiple redox events in cyclic voltammograms. Using a modified Faster R-CNN architecture with a 1D ResNet 
-          backbone, our model can simultaneously identify the locations and mechanisms of multiple redox processes 
-          in complex voltammograms. This represents a significant advancement over previous methods that were limited 
-          to single-event analysis or required extensive manual feature engineering.
+          <strong>Abstract:</strong> In electrochemical analysis, mechanism assignment is fundamental to understanding the chemistry of a system. The detection and classification of electrochemical mechanisms in cyclic voltammetry set the foundation for subsequent quantitative evaluation and practical application, but are often based on relatively subjective visual analyses. Deep-learning (DL) techniques provide an alternative, automated means that can support experimentalists in mechanism assignment. Herein, we present a custom DL architecture dubbed as EchemNet, capable of assigning both voltage windows and mechanism classes to electrochemical events within cyclic voltammograms of multiple redox events. The developed technique detects over 96% of all electrochemical events in simulated test data and shows a classification accuracy of up to 97.2% on redox events with 8 known mechanisms. This newly developed DL model, the first of its kind, proves the feasibility of redox-event detection and electrochemical mechanism classification with minimal a priori knowledge. The DL model will augment human researchers’ productivity and constitute a critical component in a general-purpose autonomous electrochemistry laboratory.
+        </div>
+        <div class="paper-image">
+          <img src="figs/Figure_CV.jpg" alt="CV Detection" width="100%">
         </div>
       </div>
 
@@ -352,11 +355,7 @@
           ACS Measurement Science Au, Volume 2, Issue 6, Pages 595-604 (2022)
         </div>
         <div class="paper-abstract">
-          <strong>Abstract:</strong> We introduce a deep learning framework for automated electrochemical mechanism 
-          identification from cyclic voltammograms. Our approach eliminates the need for manual feature extraction 
-          and expert interpretation, enabling rapid and accurate classification of electrochemical mechanisms. 
-          The method demonstrates high accuracy across various experimental conditions and noise levels, making it 
-          suitable for real-world applications in electrochemical analysis.
+          <strong>Abstract:</strong> For decades, employing cyclic voltammetry for mechanistic investigation has demanded manual inspection of voltammograms. Here, we report a deep-learning-based algorithm that automatically analyzes cyclic voltammograms and designates a probable electrochemical mechanism among five of the most common ones in homogeneous molecular electrochemistry. The reported algorithm will aid researchers’ mechanistic analyses, utilize otherwise elusive features in voltammograms, and experimentally observe the gradual mechanism transitions encountered in electrochemistry. An automated voltammogram analysis will aid the analysis of complex electrochemical systems and promise autonomous high-throughput research in electrochemistry with minimal human interference.
         </div>
       </div>
 
@@ -371,11 +370,28 @@
           The Journal of Physical Chemistry C, Volume 129, Issue 2, Pages 1044-1051 (2025)
         </div>
         <div class="paper-abstract">
-          <strong>Abstract:</strong> This study provides a systematic investigation of data preprocessing techniques 
-          for electrochemical impedance spectroscopy (EIS) data in machine learning applications. We evaluate various 
-          preprocessing strategies including normalization methods, feature scaling approaches, and data representation 
-          formats. Our findings offer practical guidelines for researchers applying machine learning to EIS analysis, 
-          significantly improving model performance and reliability.
+          <strong>Abstract:</strong> Electrochemical impedance spectroscopy (EIS) is an important analytical technique for the understanding of electrochemical systems. With the recent advent and burgeoning deployment of machine learning (ML) in EIS analysis, a critical yet hitherto unanswered question emerges: what is the appropriate manner to preprocess the EIS data for ML-based analysis? While the preprocessing of a model's input data is known to be critical for a successful deployment of the ML model, EIS is known to possess multiple classical venues of data representation, and moreover, a proper data normalization protocol for comparative EIS studies remains elusive. Here, we report the methodology and the outcomes that evaluate the efficacy of multiple data preprocessing methods in an ML-based EIS analysis. Within our proof-of-concept parameter space, plotting the input training data's impedance magnitude against phase angle while individually normalizing each EIS curve yields the highest accuracy and robustness in the correspondingly established residual neural network (ResNet) model. Rationalized by additional “importance” analysis of the input data, such a data representation method extracts information and hidden features more effectively. While the Nyquist plot is widely used in manual analysis, a different data representation of EIS data seems equally plausible for ML-based EIS analysis. Our work offers a protocol for future researchers to decide on the proper preprocessing method for different ML applications in electrochemistry on a case-by-case basis.
+        </div>
+        <div class="paper-image">
+          <img src="figs/Figure_EIS.jpg" alt="EIS Analysis" width="100%">
+        </div>
+      </div>
+
+      <div class="paper-card">
+        <div class="paper-title">
+          Autonomous closed-loop mechanistic investigation of molecular electrochemistry via automation
+        </div>
+        <div class="paper-authors">
+          Hongyuan Sheng, et al.
+        </div>
+        <div class="paper-venue">
+          Nature Communications, Volume 15, Issue 1, Pages 2781 (2024)
+        </div>
+        <div class="paper-abstract">
+          <strong>Abstract:</strong> Electrochemical research often requires stringent combinations of experimental parameters that are demanding to manually locate. Recent advances in automated instrumentation and machine-learning algorithms unlock the possibility for accelerated studies of electrochemical fundamentals via high-throughput, online decision-making. Here we report an autonomous electrochemical platform that implements an adaptive, closed-loop workflow for mechanistic investigation of molecular electrochemistry. As a proof-of-concept, this platform autonomously identifies and investigates an EC mechanism, an interfacial electron transfer (E step) followed by a solution reaction (C step), for cobalt tetraphenylporphyrin exposed to a library of organohalide electrophiles. The generally applicable workflow accurately discerns the EC mechanism’s presence amid negative controls and outliers, adaptively designs desired experimental conditions, and quantitatively extracts kinetic information of the C step spanning over 7 orders of magnitude, from which mechanistic insights into oxidative addition pathways are gained. This work opens opportunities for autonomous mechanistic discoveries in self-driving electrochemistry laboratories without manual intervention.
+        </div>
+        <div class="paper-image">
+          <img src="figs/Figure_Automation.jpg" alt="Electrochemical Automation" width="100%">
         </div>
       </div>
     </section>
@@ -394,27 +410,14 @@
     </section>
 
     <section>
-      <h2>Installation</h2>
+      <h2>Installation & Usage</h2>
       <h3>Quick Start</h3>
       <p>Clone the repository and set up the environment:</p>
       <pre><code>git clone https://github.com/UNCSciML/redox-detecting.git
 cd redox-detecting
 conda env create -f environment.yml
 conda activate chem</code></pre>
-
-      <h3>Requirements</h3>
-      <ul>
-        <li>Python 3.10 or higher</li>
-        <li>PyTorch 1.12.1 with CUDA support</li>
-        <li>PyTorch Lightning 1.8.4</li>
-        <li>NumPy, Pandas, Matplotlib, scikit-learn</li>
-        <li>TensorBoard for visualization</li>
-      </ul>
-    </section>
-
-    <section>
-      <h2>Usage</h2>
-      <h3>Training</h3>
+<h3>Training</h3>
       <pre><code>python train.py</code></pre>
       
       <h3>Testing</h3>
@@ -427,65 +430,20 @@ conda activate chem</code></pre>
         Model parameters and training configurations can be adjusted in <code>src/config/parameters.py</code>. 
         This includes settings for data paths, noise levels, scan rate configurations, and model hyperparameters.
       </p>
-    </section>
 
-    <section>
-      <h2>Citation</h2>
-      <p>If you use this code in your research, please cite the relevant papers:</p>
-      
-      <div class="bibtex">@article{hoar2024redox,
-  title={Redox-Detecting Deep Learning for Mechanism Discernment in Cyclic Voltammograms of Multiple Redox Events},
-  author={Hoar, Benjamin B. and others},
-  journal={ACS Electrochemistry},
-  volume={1},
-  number={1},
-  pages={52--62},
-  year={2024},
-  publisher={ACS Publications}
-}
-
-@article{hoar2022electrochemical,
-  title={Electrochemical mechanistic analysis from cyclic voltammograms based on deep learning},
-  author={Hoar, Benjamin B. and others},
-  journal={ACS Measurement Science Au},
-  volume={2},
-  number={6},
-  pages={595--604},
-  year={2022},
-  publisher={ACS Publications}
-}
-
-@article{sun2025inquiry,
-  title={Inquiry into the Appropriate Data Preprocessing of Electrochemical Impedance Spectroscopy for Machine Learning},
-  author={Sun, Jingwen and others},
-  journal={The Journal of Physical Chemistry C},
-  volume={129},
-  number={2},
-  pages={1044--1051},
-  year={2025},
-  publisher={ACS Publications}
-}</div>
-    </section>
-
-    <section>
-      <h2>License</h2>
-      <p>
-        This project is licensed under the <strong>Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 
-        International License</strong> (CC BY-NC-ND 4.0). See the <a href="LICENSE">LICENSE</a> file for details.
-      </p>
     </section>
 
     <section>
       <h2>Acknowledgments</h2>
       <p>
-        This work was supported by the University of North Carolina School of Science and Mathematics. 
-        We thank all contributors and collaborators who made this research possible.
+          This work was supported by NSF-CHE-2140762; NSF-CHE-2247426.
+          We thank all contributors and collaborators who made this research possible.
       </p>
     </section>
   </div>
 
   <footer>
-    <p>&copy; 2024 UNC School of Science and Mathematics. All rights reserved.</p>
+    <p>&copy; 2025 Open-EChemNet. All rights reserved.</p>
     <p>Made with ❤️ for the electrochemistry and machine learning community</p>
   </footer>
 </body>
