@@ -1,8 +1,8 @@
 import numpy as np
 import torch
 
-from utils import box_similarity
-from parameters import Parameters
+from src.utils.utils import box_similarity
+from src.config.parameters import Parameters
 
 pars = Parameters()
 

@@ -6,9 +6,9 @@ import torch.nn as nn
 from pytorch_lightning.callbacks import ModelCheckpoint, ModelSummary
 from pytorch_lightning.strategies.ddp import DDPStrategy
 
-from data import DetectionDataModule
-from fasterRCNN import FasterRCNNwrap
-from parameters import Parameters
+from src.data.data import DetectionDataModule
+from src.models.fasterRCNN import FasterRCNNwrap
+from src.config.parameters import Parameters
 pars = Parameters()
 
 class_dict_9 = {

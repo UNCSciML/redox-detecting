@@ -8,13 +8,13 @@ import matplotlib.pyplot as plt
 from itertools import combinations
 from tensorboard.backend.event_processing.event_accumulator import EventAccumulator
 
-from utils import box_similarity
-from plot import plotData, plotBoundingBox
-from data import retrieveDataset, rescaleData, expandScanRate
-from backbone import BackboneNetWrap
-from fasterRCNN import FasterRCNNwrap
-from parameters import Parameters
-from stats import StatCalculator
+from src.utils.utils import box_similarity
+from src.utils.plot import plotData, plotBoundingBox
+from src.data.data import retrieveDataset, rescaleData, expandScanRate
+from src.models.backbone import BackboneNetWrap
+from src.models.fasterRCNN import FasterRCNNwrap
+from src.config.parameters import Parameters
+from src.utils.stats import StatCalculator
 
 pars = Parameters()
 
