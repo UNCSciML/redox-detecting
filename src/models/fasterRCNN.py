@@ -4,10 +4,10 @@ import torch.nn as nn
 import numpy as np
 import os
 
-from resnet1d import BasicBlock, ResNet
-from utils import AnchorGenerator, FastRCNNPredictor, GeneralizedRCNNTransform, MultiScaleRoIAlign, RegionProposalNetwork1D, RoIHeads1d, RPNHead, box_similarity
-from stats import StatCalculator, getBatchAcc
-from parameters import Parameters
+from src.models.resnet1d import BasicBlock, ResNet
+from src.utils.utils import AnchorGenerator, FastRCNNPredictor, GeneralizedRCNNTransform, MultiScaleRoIAlign, RegionProposalNetwork1D, RoIHeads1d, RPNHead, box_similarity
+from src.utils.stats import StatCalculator, getBatchAcc
+from src.config.parameters import Parameters
 pars = Parameters()
 
 class FasterRCNN(nn.Module):

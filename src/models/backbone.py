@@ -5,7 +5,7 @@ import torch
 import torch.nn as nn
 import torch.nn.functional as F
 
-from resnet1d import BasicBlock, ResNet
+from src.models.resnet1d import BasicBlock, ResNet
 
 
 class BackboneNet(nn.Module):

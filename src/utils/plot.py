@@ -2,7 +2,7 @@ import numpy as np
 from matplotlib.colors import ListedColormap, Normalize
 import matplotlib.cm as cm
 
-from parameters import Parameters
+from src.config.parameters import Parameters
 pars = Parameters()
 
 
